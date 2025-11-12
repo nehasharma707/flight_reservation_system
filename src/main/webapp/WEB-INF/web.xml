@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+  <display-name>Flight Reservation System</display-name>
+
+  <!-- ============================= -->
+  <!-- ✈️  Flight Booking Servlet -->
+  <!-- ============================= -->
+  <servlet>
+    <servlet-name>FlightServlet</servlet-name>
+    <servlet-class>com.nimbus.frs.controller.FlightServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>FlightServlet</servlet-name>
+    <url-pattern>/book</url-pattern>
+  </servlet-mapping>
+
+  <!-- ============================= -->
+  <!-- 🎟️  Ticket Download Servlet -->
+  <!-- ============================= -->
+  <servlet>
+    <servlet-name>TicketServlet</servlet-name>
+    <servlet-class>com.nimbus.frs.controller.TicketServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>TicketServlet</servlet-name>
+    <url-pattern>/ticket</url-pattern>
+  </servlet-mapping>
+
+  <!-- ============================= -->
+  <!-- 📋  View All Bookings Servlet -->
+  <!-- ============================= -->
+  <servlet>
+    <servlet-name>ViewBookingsServlet</servlet-name>
+    <servlet-class>com.nimbus.frs.controller.ViewBookingsServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>ViewBookingsServlet</servlet-name>
+    <url-pattern>/viewBookings</url-pattern>
+  </servlet-mapping>
+
+  <!-- ============================= -->
+  <!-- 🏠  Welcome Page -->
+  <!-- ============================= -->
+  <welcome-file-list>
+    <welcome-file>home.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
+
